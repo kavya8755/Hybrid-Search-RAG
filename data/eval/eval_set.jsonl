@@ -1,0 +1,4 @@
+{"question":"What is hybrid search and why use it?","must_contain":["dense","sparse"]}
+{"question":"Name two common fusion strategies in hybrid retrieval.","must_contain":["weighted","rrf"]}
+{"question":"What are three key RAG design points mentioned?","must_contain":["chunking","metadata","evaluation"]}
+
